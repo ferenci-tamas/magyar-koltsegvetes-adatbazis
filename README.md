@@ -1,7 +1,7 @@
 Magyar költségvetések adatbázisa (1949–2027)
 ================
 Ferenci Tamás (<https://www.medstat.hu/>)<br>
-2026. november 24.
+2026. november 29.
 
 Az ország költségvetése alapvetően határozza meg életünk kereteit: egyik
 oldalról megmutatja, hogy az állam mennyi adót, járulékot szed be, másik
@@ -56,8 +56,8 @@ esetre, ha a Parlament honlapja bármi miatt nem lenne elérhető.
 (Mégiscsak az ország életének alapvető kereteiről tanúskodó
 dokumentumokról van szó; kritikusan fontos, hogy az utókor számára
 nagyon biztonságosan megőrizzük ezeket.) Emellett, félig-meddig
-illusztrációként is egy ilyen adatbázis felhasználási lehetőségeire, és
-a költségvetésről szóló diskurzusok támogatására, egy konkrét gépi úton
+illusztrációként is egy ilyen adatbázis felhasználási lehetőségeire és a
+költségvetésről szóló diskurzusok támogatására, egy konkrét gépi úton
 feldolgozható formátumra történő átalakítást is bemutatok a
 költségvetések egy nagyon fontos jellemzőjére vonatkozóan.
 
@@ -74,13 +74,20 @@ A mindenkori magyar költségvetésnek 5 alapvető dokumentuma van:
   és elfogadott módosító javaslatokat nem tartalmazza.
 - A költségvetési törvény. Ez már tartalmazza az elfogadott módosító
   javaslatok hatását, viszont nincs hozzá indokolás, és így
-  indokolás-mellékletek sem.
-- Módosítások. A költségvetési törvény menet közben módosítható.
+  indokolás-mellékletek sem. A később bemutatandó zárszámadás viszont
+  tartalmazza ezeket az adatokat, így, ha csak utólag is, de elérhetővé
+  válnak; a zárszámadás ezt [hívja
+  úgy](https://njt.jog.gov.hu/jogszabaly/2011-195-00-00), hogy „eredeti
+  előirányzat”.
+- Módosítások. A költségvetési törvény menet közben módosítható. Itt is
+  igaz, hogy ennek nincsenek mellékletei, de a zárszamadás – utólag –
+  tartalmazza; a neve „módosított előirányzat”.
 - Zárszámadás tervezete. Ez számol be a költségvetés tényleges
   teljesítéséről: hogy mi és hogyan valósult meg a tervekből. A formátum
   nagyon hasonló: a tervezet egy benyújtott törvényjavaslat,
   törvényszöveggel és rengeteg melléklettel; külön oldala van általában
   a Parlament honlapján, és módosulhat a módosító javaslatok fényében.
+  Az elnevezés: „teljesítés”.
 - Zárszámadási törvény. Ez a végleges szövege a zárszámadásnak (de itt
   is igaz, hogy indokolást és azok mellékleteit nem tartalmazza).
 
@@ -180,10 +187,10 @@ nincs rájuk magyarázatom:
   más számot adnak meg a különböző évek táblázatai. Tehát nem arról van
   szó, hogy T. év előirányzata nem egyezik a zárszámadásbeli
   teljesítéssel, vagy a módosított előirányzattal, ez magától értetődő,
-  hanem arról, hogy *ugyanarról* az előirányzatról más számot közöl
-  az T. évi és az T+1. évi táblázat. Miközben az előirányzat az, ami az
-  eredetileg tervezett érték, ez nem változhatna meg attól, hogy később
-  írjuk le az értékét.
+  hanem arról, hogy *ugyanarról* az értékről más számot közöl az T. évi
+  és az T+1. évi táblázat. (Például a 2004-re vonatkozó zárszámadás mást
+  tartalmaz a 2003-as teljesítésről, mint a 2003-ra vonatkozó, pedig
+  mindkét esetben 2003. évi teljesítésről van szól.)
 - Bizonyos esetekben (pl. 2016. évi zárszámadás) az államháztartás
   konszolidált funkcionális kiadásai közül hiányzik az F01.e kategória
   (az F01.d után az F01.f jön). Furcsa lenne, hogy egyszerűen
